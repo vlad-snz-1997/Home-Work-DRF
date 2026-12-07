@@ -1,0 +1,245 @@
+[
+  {
+    "model": "advertisements.advertisement",
+    "pk": 1,
+    "fields": {
+      "title": [
+        "Продаю велосипед",
+        "Горный велосипед, состояние отличное, 21 скорость."
+      ],
+      "description": "Горный велосипед, состояние отличное, 21 скорость.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-20",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 2,
+    "fields": {
+      "title": [
+        "Отдам котёнка в добрые руки",
+        "Котёнку 2 месяца, к лотку приучен."
+      ],
+      "description": "Котёнку 2 месяца, к лотку приучен.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-21",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 3,
+    "fields": {
+      "title": [
+        "Сдам комнату",
+        "Комната в 2-комнатной квартире, чистая и светлая."
+      ],
+      "description": "Комната в 2-комнатной квартире, чистая и светлая.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-23",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 4,
+    "fields": {
+      "title": [
+        "Ремонт телефонов",
+        "Замена экрана, аккумулятора, зарядных разъёмов."
+      ],
+      "description": "Замена экрана, аккумулятора, зарядных разъёмов.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-24",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 5,
+    "fields": {
+      "title": [
+        "Продаю зимние шины",
+        "Комплект 195/65 R15, пробег один сезон."
+      ],
+      "description": "Комплект 195/65 R15, пробег один сезон.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-25",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 6,
+    "fields": {
+      "title": [
+        "Репетитор по математике",
+        "Готовлю к ЕГЭ и ОГЭ, онлайн и очно."
+      ],
+      "description": "Готовлю к ЕГЭ и ОГЭ, онлайн и очно.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-26",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 7,
+    "fields": {
+      "title": [
+        "Фотограф на праздник",
+        "Индивидуальная и семейная фотосессия."
+      ],
+      "description": "Индивидуальная и семейная фотосессия.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-28",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 8,
+    "fields": {
+      "title": [
+        "Продаю настольные игры",
+        "Каркассон, Манчкин, Уно — всё в отличном состоянии."
+      ],
+      "description": "Каркассон, Манчкин, Уно — всё в отличном состоянии.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-29",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 9,
+    "fields": {
+      "title": [
+        "Грузоперевозки",
+        "Газель, переезды, доставка мебели, недорого."
+      ],
+      "description": "Газель, переезды, доставка мебели, недорого.",
+      "status": "OPEN",
+      "creator": 1,
+      "created_at": "2026-11-30",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 10,
+    "fields": {
+      "title": "Куплю диван б/у",
+      "description": "Рассмотрю варианты в хорошем состоянии.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 11,
+    "fields": {
+      "title": "Ищу собаковыгула",
+      "description": "Нужна помощь с выгулом пса по утрам.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 12,
+    "fields": {
+      "title": "Продаю гитару",
+      "description": "Акустическая гитара, чехол в подарок.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 13,
+    "fields": {
+      "title": "Строительные работы",
+      "description": "Штукатурка, шпаклёвка, малярные работы.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 14,
+    "fields": {
+      "title": "Сдам гараж",
+      "description": "Тёплый гараж, охраняемая территория.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-04",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 15,
+    "fields": {
+      "title": "Продаю ноутбук",
+      "description": "14 дюймов, 16 ГБ ОЗУ, SSD 512 ГБ.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 16,
+    "fields": {
+      "title": "Уборка квартир",
+      "description": "Генеральная и поддерживающая уборка.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-06",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 17,
+    "fields": {
+      "title": "Продаю детскую коляску",
+      "description": "Коляска-трансформер, чистая, без повреждений.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-07",
+      "updated_at": "2026-12-07"
+    }
+  },
+  {
+    "model": "advertisements.advertisement",
+    "pk": 18,
+    "fields": {
+      "title": "Требуется помощник на склад",
+      "description": "График 2/2, оформление по ТК.",
+      "status": "OPEN",
+      "creator": 2,
+      "created_at": "2026-12-07",
+      "updated_at": "2026-12-07"
+    }
+  }
+]
